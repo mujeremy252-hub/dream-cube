@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dream Cube — A living, breathing dynamic desktop wallpaper</title>
+  <meta name="description" content="Dream Cube: a 30-second seamless-loop dynamic desktop wallpaper for Windows 10/11. Safe Edition, Challenge Edition, and a matching Remover.">
+  <!-- Google Search Console verification token will be inserted here after the property is added. -->
+  <style>
+    :root {
+      --ink: #1f2937;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --bg: #f4f6fa;
+      --card: #ffffff;
+      --blue: #3b82f6;
+      --orange: #f08a3c;
+      --soft-orange: #fdf0e6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 2.2rem; margin: 0 0 8px; }
+    h2 { font-size: 1.4rem; margin: 40px 0 12px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
+    p { margin: 10px 0; }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .subtitle { font-size: 1.15rem; color: var(--muted); margin: 0 0 16px; }
+    .badges img { margin: 2px 6px 2px 0; }
+    .hero { width: 100%; border-radius: 12px; margin: 18px 0; display: block; }
+    .gallery img { width: 100%; border-radius: 12px; margin: 16px 0; display: block; }
+    .note { color: var(--muted); font-size: 0.92rem; }
+    .warn {
+      background: var(--soft-orange);
+      border-left: 4px solid var(--orange);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+    }
+    ul, ol { padding-left: 22px; }
+    li { margin: 6px 0; }
+    table { width: 100%; border-collapse: collapse; margin: 14px 0; background: var(--card); border-radius: 10px; overflow: hidden; }
+    th, td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+    th { background: #f9fafb; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; background: #eef2f7; padding: 1px 5px; border-radius: 4px; }
+    pre { background: #0f1420; color: #e5e7eb; padding: 16px; border-radius: 10px; overflow-x: auto; }
+    pre code { background: none; padding: 0; color: inherit; }
+    .toc { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 20px; }
+    .toc ul { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+
+    <h1>Dream Cube</h1>
+    <p class="subtitle">A living, breathing dynamic desktop wallpaper.</p>
+
+    <div class="badges">
+      <img src="https://img.shields.io/badge/Windows-10/11-3b82f6" alt="Windows 10/11">
+      <img src="https://img.shields.io/badge/Edge-required-99a3b3" alt="Edge required">
+      <img src="https://img.shields.io/badge/type-Live%20Wallpaper-f4f6fa" alt="Live Wallpaper">
+      <img src="https://img.shields.io/badge/status-Demo%20%2F%20Prank-f08a3c" alt="Demo / Prank">
+      <img src="https://img.shields.io/badge/hiding-None-99a3b3" alt="No system-level hiding">
+    </div>
+
+    <img class="hero" src="assets/hero_dream-cube.jpg" alt="Dream Cube hero">
+
+    <p>Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, lets light through, spins on its own, scatters, rotates as a whole, and closes back up in a seamless 30-second loop, quietly sitting at the center of your desktop.</p>
+
+    <div class="warn">
+      ⚠️ This is a <strong>wallpaper + prank demo</strong>, not a virus, trojan, or ransomware. The Challenge Edition resists uninstall, but a dedicated Remover is always provided so you are never stuck.
+    </div>
+
+    <nav class="toc">
+      <strong>Contents</strong>
+      <ul>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#editions">Editions</a></li>
+        <li><a href="#system-behavior">System behavior</a></li>
+        <li><a href="#quick-start">Quick Start</a></li>
+        <li><a href="#why-challenge">Why a Challenge Edition exists</a></li>
+        <li><a href="#what-it-does">What it does on your machine</a></li>
+        <li><a href="#how-resists">How the Challenge resists removal</a></li>
+        <li><a href="#full-uninstall">Full uninstall</a></li>
+        <li><a href="#requirements">Requirements</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#limitations">Known limitations</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#feedback">Feedback</a></li>
+        <li><a href="#disclaimer">Disclaimer</a></li>
+        <li><a href="#license">License</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="features">Features</h2>
+    <ul>
+      <li>🧊 <strong>30-second seamless loop</strong>: gather → light through gaps → individual spins → scatter → whole rotation → slow return.</li>
+      <li>🪟 <strong>Embedded into the desktop layer</strong>: shown as a fullscreen Edge kiosk behind your normal windows.</li>
+      <li>🧹 <strong>Clean Safe Edition uninstall</strong>: removes only this app, keeps your original wallpaper, and leaves system wallpaper settings untouched.</li>
+      <li>🎭 <strong>Optional Challenge Edition</strong>: a prank you can try to remove yourself; the matching Remover can wipe it clean at any time.</li>
+      <li>👁 <strong>Visible behavior</strong>: processes and startup entries are visible in Task Manager and the Startup folder; no system-level hiding.</li>
+    </ul>
+
+    <h2 id="gallery">Gallery</h2>
+    <div class="gallery">
+      <img src="assets/stages_six-stages.jpg" alt="Six stages of the cube loop">
+      <img src="assets/desktop_mockup.jpg" alt="Desktop mockup">
+    </div>
+    <p class="note">Desktop icons are a visual mockup.</p>
+
+    <h2 id="editions">Editions</h2>
+    <table>
+      <thead>
+        <tr><th>Edition</th><th>Description</th><th>For whom</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Safe Edition</strong></td>
+          <td>Wallpaper only. No anti-uninstall watchdog, no self-copy. Uninstall removes this app and keeps your original wallpaper.</td>
+          <td>People who just want a wallpaper</td>
+        </tr>
+        <tr>
+          <td><strong>Challenge Edition</strong></td>
+          <td>Prank: resists uninstall, taunts in popups, heals itself. See if you can remove it.</td>
+          <td>People who want a prank / a test</td>
+        </tr>
+        <tr>
+          <td><strong>Remover</strong></td>
+          <td>The matching key. Double-click once to clear processes, shortcuts, folder and registry entry via a private channel.</td>
+          <td>Everyone who installs the Challenge Edition</td>
+        </tr>
+      </tbody>
+    </table>
+    <table>
+      <thead>
+        <tr><th>Edition</th><th>Purpose</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Safe</td><td>Standard wallpaper, no restrictions.</td></tr>
+        <tr><td>Challenge</td><td>Interactive wallpaper with unlock conditions.</td></tr>
+        <tr><td>Remover</td><td>Utility that terminates the running wallpaper process.</td></tr>
+      </tbody>
+    </table>
+    <p>The <code>Remover</code> only stops this app's own processes. It removes this app's own shortcuts, install folder, kiosk profile, and its own uninstall registration; it does not touch other running programs or user files.</p>
+    <div class="warn">
+      When you download the Challenge Edition, <strong>also download the Remover</strong> and keep it handy. The Remover cannot be used as a wallpaper on its own.
+    </div>
+    <p>Download all builds from <a href="https://github.com/mujeremy252-hub/dream-cube/releases">Releases</a>.</p>
+
+    <h2 id="system-behavior">System behavior</h2>
+    <ul>
+      <li>Writes its own assets to <code>%LOCALAPPDATA%\DreamCube</code>.</li>
+      <li>Adds a shortcut in the user's Startup folder (<code>%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup</code>) for auto-start; that shortcut is removed on uninstall or by the Remover.</li>
+      <li>Writes only one HKCU registry entry: its own uninstall registration under <code>Software\Microsoft\Windows\CurrentVersion\Uninstall\DreamCubeWallpaper</code>. It does not write HKLM, and does not touch <code>HKCU\Control Panel\Desktop</code> (the system wallpaper settings).</li>
+      <li>No network access.</li>
+      <li>No code injection into other processes, no DLL injection, no process hooking, no driver.</li>
+      <li>The Remover stops only processes belonging to this app, and removes this app's own shortcuts, install folder, kiosk profile, and uninstall registration; it does not affect other running programs or user files.</li>
+    </ul>
+
+    <h2 id="quick-start">Quick Start</h2>
+    <p><strong>Requirements</strong>: Windows 10 / 11 with Microsoft Edge (built into Windows).</p>
+    <ol>
+      <li>Download the edition you want from <a href="https://github.com/mujeremy252-hub/dream-cube/releases">Releases</a>;</li>
+      <li>Double-click it and click <strong>Install</strong> (desktop shortcut and startup entry are optional);</li>
+      <li>The wallpaper appears in the desktop layer. To uninstall, click <strong>Uninstall</strong> in the window or remove it from Control Panel.</li>
+    </ol>
+
+    <h2 id="why-challenge">Why a Challenge Edition exists</h2>
+    <p>During early development of the wallpaper, a self-healing behavior was accidentally left in: once a process is killed, a file deleted, or a shortcut removed, it restores itself. This build was <strong>hard to uninstall</strong> — originally a bug that should have been fixed.</p>
+    <p>Instead of hiding it, I kept it separately as the <strong>Challenge Edition</strong>: a small challenge to see whether you can uninstall it cleanly. Because it really does resist normal uninstall, a dedicated <strong>Remover</strong> is shipped alongside it. Double-click once to remove everything cleanly — no black screen, and your original wallpaper stays untouched.</p>
+
+    <h2 id="what-it-does">What it does on your machine</h2>
+    <ul>
+      <li>The wallpaper host launches a fullscreen Edge kiosk; a dedicated browser profile lives under <code>%LOCALAPPDATA%\DreamCube</code>;</li>
+      <li>Desktop shortcut and startup entry are optional; the uninstall entry is written to the current user's registry;</li>
+      <li>The Safe Edition has no separate anti-uninstall watchdog and does not copy itself elsewhere;</li>
+      <li>It does not call the wallpaper API, does not change the system wallpaper registry, and does not install a persistent scheduled task; processes and startup entries stay visible.</li>
+    </ul>
+
+    <h2 id="how-resists">How the Challenge resists removal</h2>
+    <table>
+      <thead>
+        <tr><th>What you do</th><th>Its reaction</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Uninstall from Control Panel / the window</td><td>Taunting popup → screen disappears → restored after a few seconds</td></tr>
+        <tr><td>Kill the process in Task Manager</td><td>Self-healing brings it back</td></tr>
+        <tr><td>Delete the install folder / replace with an empty file of the same name</td><td>Verified by file fingerprint, then restored to the genuine copy</td></tr>
+        <tr><td>Delete desktop / startup shortcuts</td><td>Rebuilt automatically</td></tr>
+        <tr><td>Delete only the desktop installer</td><td>No effect — the app already lives in the install folder</td></tr>
+      </tbody>
+    </table>
+    <p>It does not hide at the system level: related processes and the startup shortcut are visible in Task Manager and the Startup folder.</p>
+
+    <h2 id="full-uninstall">Full uninstall</h2>
+    <p><strong>Recommended: double-click the Remover</strong> (<code>DreamCube-Remover-v1.0.0.exe</code>) and wait a few seconds. Your original wallpaper is restored.</p>
+    <p>Without the Remover, run these back to back (do not pause long between steps):</p>
+    <pre><code># 1. Stop related processes (wallpaper host + watchdog + fullscreen Edge)
+Get-CimInstance Win32_Process | Where-Object { $_.ExecutablePath -like "$env:LOCALAPPDATA\DreamCube\*" } |
+  ForEach-Object { taskkill /F /PID $_.ProcessId /T }
+Get-CimInstance Win32_Process -Filter "Name='msedge.exe'" |
+  Where-Object { $_.CommandLine -like '*--kiosk*' } |
+  ForEach-Object { taskkill /F /PID $_.ProcessId /T }
+
+# 2. Remove folder, startup shortcut, uninstall entry
+Remove-Item "$env:LOCALAPPDATA\DreamCube" -Recurse -Force
+Remove-Item "$env:APPDATA\Microsoft\Windows\Start Menu\Programs\Startup\Dream Cube Challenge.lnk" -Force
+Remove-Item "HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall\DreamCubeWallpaper" -Recurse -Force</code></pre>
+    <p>If something remains, run it again.</p>
+
+    <h2 id="requirements">Requirements</h2>
+    <ul>
+      <li>Windows 10 / 11 (64-bit);</li>
+      <li>Microsoft Edge (built into Windows);</li>
+      <li>Wallpaper only, no extra desktop overlay;</li>
+      <li>Uninstall does not change your original wallpaper.</li>
+    </ul>
+
+    <h2 id="faq">FAQ</h2>
+    <p><strong>Q: A blue SmartScreen window pops up on launch?</strong><br>
+    A: The installer is not code-signed, so SmartScreen may warn. After confirming you downloaded it from the official Releases page, click "More info → Run anyway".</p>
+    <p><strong>Q: Edge is reported missing or the wallpaper fails to start?</strong><br>
+    A: The wallpaper relies on the Edge fullscreen kiosk. If Edge was removed or stripped, restore Edge first and run again.</p>
+    <p><strong>Q: Antivirus flags or blocks it?</strong><br>
+    A: The packaged binary is unsigned and heuristic rules may false-positive. This project uses no encrypted loader and no AV evasion. Please report it in an Issue with the AV name and error.</p>
+    <p><strong>Q: My wallpaper did not restore after uninstall?</strong><br>
+    A: The Remover / uninstaller does not touch the wallpaper registry, so your original wallpaper should return automatically. If not, pick it again in Settings → Personalization → Background.</p>
+    <p><strong>Q: Could the Challenge stay on my machine without my knowledge?</strong><br>
+    A: No. The Remover is always provided as the exit channel; the manual fallback commands are above, and all processes and startup entries are visible.</p>
+
+    <h2 id="limitations">Known limitations</h2>
+    <ul>
+      <li>Multi-monitor / high-refresh behavior follows the current build;</li>
+      <li>No custom wallpaper asset or multiple motion presets;</li>
+      <li>No background updater; update manually by downloading the new release.</li>
+    </ul>
+
+    <h2 id="roadmap">Roadmap</h2>
+    <ul>
+      <li>Multi-monitor support;</li>
+      <li>Optional color / motion presets;</li>
+      <li>A clearer hero GIF or demo video.</li>
+    </ul>
+
+    <h2 id="feedback">Feedback</h2>
+    <p>Please open an <a href="https://github.com/mujeremy252-hub/dream-cube/issues">Issue</a> with your Windows version, the edition used (Safe / Challenge / Remover), a screenshot of the error, and the steps you took.</p>
+
+    <h2 id="disclaimer">Disclaimer</h2>
+    <p>This project is an interactive wallpaper demo provided "as-is", without any express or implied warranty. Use it voluntarily; you are responsible for the consequences of its use.</p>
+
+    <h2 id="license">License</h2>
+    <p>See <a href="https://github.com/mujeremy252-hub/dream-cube/blob/main/LICENSE">LICENSE</a>.</p>
+
+  </div>
+</body>
+</html>
