@@ -19,6 +19,7 @@ Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, le
 - [Features](#features)
 - [Gallery](#gallery)
 - [Editions](#editions)
+- [System behavior](#system-behavior)
 - [Quick Start](#quick-start)
 - [Why a Challenge Edition exists](#why-a-challenge-edition-exists)
 - [What it does on your machine](#what-it-does-on-your-machine)
@@ -56,9 +57,26 @@ Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, le
 | **Challenge Edition** | Prank: resists uninstall, taunts in popups, heals itself. See if you can remove it. | People who want a prank / a test |
 | **Remover** | The matching key. Double-click once to clear processes, shortcuts, folder and registry entry via a private channel. | Everyone who installs the Challenge Edition |
 
+| Edition | Purpose |
+| --- | --- |
+| Safe | Standard wallpaper, no restrictions. |
+| Challenge | Interactive wallpaper with unlock conditions. |
+| Remover | Utility that terminates the running wallpaper process. |
+
+The `Remover` only stops this app's own processes. It removes this app's own shortcuts, install folder, kiosk profile, and its own uninstall registration; it does not touch other running programs or user files.
+
 > When you download the Challenge Edition, **also download the Remover** and keep it handy. The Remover cannot be used as a wallpaper on its own.
 
 Download all builds from [Releases](../../releases).
+
+## System behavior
+
+- Writes its own assets to `%LOCALAPPDATA%\DreamCube`.
+- Adds a shortcut in the user's Startup folder (`%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup`) for auto-start; that shortcut is removed on uninstall or by the Remover.
+- Writes only one HKCU registry entry: its own uninstall registration under `Software\Microsoft\Windows\CurrentVersion\Uninstall\DreamCubeWallpaper`. It does not write HKLM, and does not touch `HKCU\Control Panel\Desktop` (the system wallpaper settings).
+- No network access.
+- No code injection into other processes, no DLL injection, no process hooking, no driver.
+- The Remover stops only processes belonging to this app, and removes this app's own shortcuts, install folder, kiosk profile, and uninstall registration; it does not affect other running programs or user files.
 
 ## Quick Start
 
@@ -157,7 +175,7 @@ Please open an [Issue](../../issues) with your Windows version, the edition used
 
 ## Disclaimer
 
-This project is a demo / prank provided "as-is", without any express or implied warranty. Use it voluntarily and with informed consent; you are responsible for the consequences of its use.
+This project is an interactive wallpaper demo provided "as-is", without any express or implied warranty. Use it voluntarily; you are responsible for the consequences of its use.
 
 ## License
 
