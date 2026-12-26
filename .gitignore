@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Build / intermediate outputs (releases/ holds the shipped installers)
+build/
+dist/
+*.spec
+_tcl_runtime/
+_tcl_data/
+_tk_data/
+
+# Internal runtime markers and tokens
+*.flag
+.iamthechosen
+stop.flag
+DreamCubeDisarm.flag
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
