@@ -7,12 +7,12 @@
 ![badge](https://img.shields.io/badge/Windows-10/11-3b82f6)
 ![badge](https://img.shields.io/badge/Edge-required-99a3b3)
 ![badge](https://img.shields.io/badge/type-Live%20Wallpaper-f4f6fa)
-![badge](https://img.shields.io/badge/status-Demo%20%2F%20Prank-f08a3c)
+![badge](https://img.shields.io/badge/status-Demo%2FChallenge-f08a3c)
 ![badge](https://img.shields.io/badge/hiding-None-99a3b3)
 
 Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, lets light through, spins on its own, scatters, rotates as a whole, and closes back up in a seamless 30-second loop, quietly sitting at the center of your desktop.
 
-> ⚠️ This is a **wallpaper + prank demo**, not a virus, trojan, or ransomware. The Challenge Edition resists uninstall, but a dedicated Remover is always provided so you are never stuck.
+> ⚠️ This is a **wallpaper demo**, not a virus, trojan, or ransomware. The Challenge Edition resists uninstall, but a dedicated Remover is always provided so you are never stuck.
 
 ## Contents
 
@@ -38,7 +38,7 @@ Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, le
 - 🧊 **30-second seamless loop**: gather → light through gaps → individual spins → scatter → whole rotation → slow return.
 - 🪟 **Embedded into the desktop layer**: shown as a fullscreen Edge kiosk behind your normal windows.
 - 🧹 **Clean Safe Edition uninstall**: removes only this app, keeps your original wallpaper, and leaves system wallpaper settings untouched.
-- 🎭 **Optional Challenge Edition**: a prank you can try to remove yourself; the matching Remover can wipe it clean at any time.
+- 🎭 **Optional Challenge Edition**: a challenge you can try to remove yourself; the matching Remover can wipe it clean at any time.
 - 👁 **Visible behavior**: processes and startup entries are visible in Task Manager and the Startup folder; no system-level hiding.
 
 ## Gallery
@@ -54,7 +54,7 @@ Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, le
 | Edition | Description | For whom |
 | --- | --- | --- |
 | **Safe Edition** | Wallpaper only. No anti-uninstall watchdog, no self-copy. Uninstall removes this app and keeps your original wallpaper. | People who just want a wallpaper |
-| **Challenge Edition** | Prank: resists uninstall, taunts in popups, heals itself. See if you can remove it. | People who want a prank / a test |
+| **Challenge Edition** | Challenge: resists uninstall, taunts in popups, heals itself. See if you can remove it. | People who want a challenge / a test |
 | **Remover** | The matching key. Double-click once to clear processes, shortcuts, folder and registry entry via a private channel. | Everyone who installs the Challenge Edition |
 
 | Edition | Purpose |
