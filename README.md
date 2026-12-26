@@ -2,7 +2,7 @@
 
 **A living, breathing dynamic desktop wallpaper.**
 
-![hero](https://aka.doubaocdn.com/s/6UDyyLjamf)
+![hero](assets/hero_dream-cube.jpg)
 
 ![badge](https://img.shields.io/badge/Windows-10/11-3b82f6)
 ![badge](https://img.shields.io/badge/Edge-required-99a3b3)
@@ -42,9 +42,9 @@ Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, le
 
 ## Gallery
 
-![six stages](https://aka.doubaocdn.com/s/wnVeOpCanr)
+![six stages](assets/stages_six-stages.jpg)
 
-![desktop mockup](https://aka.doubaocdn.com/s/f9QTvyRAsp)
+![desktop mockup](assets/desktop_mockup.jpg)
 
 *Desktop icons are a visual mockup.*
 

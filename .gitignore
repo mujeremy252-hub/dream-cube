@@ -25,3 +25,12 @@ desktop.ini
 .DS_Store
 .idea/
 .vscode/
+
+# Local preview artifacts (not part of the published repo)
+preview.html
+preview.png
+preview_slice*.png
+
+# Installers are attached to GitHub Releases, not committed to git
+releases/*.exe
+releases/*.md
