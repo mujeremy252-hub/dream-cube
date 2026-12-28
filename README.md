@@ -45,6 +45,8 @@ Set against a soft pink-and-blue mist, a blue-and-orange cube slowly gathers, le
 
 ![six stages](assets/stages_six-stages.jpg)
 
+![Dream Cube 30-second seamless loop](assets/dream-cube-loop.gif)
+
 ![desktop mockup](assets/desktop_mockup.jpg)
 
 *Desktop icons are a visual mockup.*
